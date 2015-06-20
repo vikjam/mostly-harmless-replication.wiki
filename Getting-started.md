@@ -9,7 +9,16 @@ You can use the app accompanied with your R installation, but it is generally ad
 # Python
 There are many ways to get started with Python. A simple approach for people interested in using Python for data analysis is to install an IDE for Python such as [Anaconda](http://continuum.io/downloads), [Python(x,y)](https://code.google.com/p/pythonxy/) or [Canopy from Enthought](https://store.enthought.com).
 
-You can also install everything from source.
+You can also install everything directly.
+
+## Installing Python without an IDE
+### Mac OS X
+You already have Python installed on OS X, but it's best to get the latest version of Python and not mess around with your system Python. One way is to use a Python manager such as [pyenv](https://github.com/yyuu/pyenv), which you can install with [Homebrew](http://brew.sh):
+```
+brew update
+brew install pyenv
+```
+Make sure to follow the instructions on [pyenv](https://github.com/yyuu/pyenv) for adding shims to your .bash_profile or .bash_rc. It's helpful to use something like the [Scipy Superpack](http://stronginference.com/ScipySuperpack/) to install all the libraries used in Python for data analysis.
 
 # Julia
 Julia does not come with much of interface, but [Juno](http://junolab.org) provides a nice graphical interface.
