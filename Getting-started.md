@@ -22,3 +22,19 @@ Make sure to follow the instructions on [pyenv](https://github.com/yyuu/pyenv) f
 
 # Julia
 Julia does not come with much of interface, but [Juno](http://junolab.org) provides a nice graphical interface.
+## Reading Stata files into Julia
+[DataRead](https://github.com/WizardMac/DataRead.jl) provides the ability to read Stata files directly into Julia. In order to install it, you'll first need to install some dependencies.
+### Mac OS X
+With OS X, you can install the necessary dependencies with the following:
+```
+brew update
+brew install ragel libiconv
+git clone git clone https://github.com/WizardMac/ReadStat.git
+cd ReadStat
+make
+sudo make install
+```
+Then you can install DataRead in Julia,
+```
+julia> Pkg.clone("https://github.com/WizardMac/DataRead.jl.git")
+```
