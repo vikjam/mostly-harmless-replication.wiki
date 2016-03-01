@@ -35,6 +35,6 @@ make
 sudo make install
 ```
 Then you can install DataRead in Julia,
-```
-julia> Pkg.clone("https://github.com/WizardMac/DataRead.jl.git")
+```julia
+Pkg.clone("https://github.com/WizardMac/DataRead.jl.git")
 ```
