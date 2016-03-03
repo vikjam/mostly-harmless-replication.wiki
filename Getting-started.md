@@ -29,7 +29,7 @@ With OS X, you can install the necessary dependencies with the following:
 ```
 brew update
 brew install ragel libiconv
-git clone git clone https://github.com/WizardMac/ReadStat.git
+git clone https://github.com/WizardMac/ReadStat.git
 cd ReadStat
 make
 sudo make install
