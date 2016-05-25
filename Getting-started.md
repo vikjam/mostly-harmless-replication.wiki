@@ -7,7 +7,7 @@ The simplest way to use Stata is simply to use the app. If you prefer to not use
 You can use the app accompanied with your R installation, but it is generally advisable to use an improved R IDE such as [RStudio](http://www.rstudio.com) or [Microsoft R Open](https://mran.microsoft.com/open/), which are both free to use. R can be invoked from the command line via the command ``R``. See below for Sublime Text support.
 
 # Python
-There are many ways to get started with Python. A simple approach for people interested in using Python for data analysis is to install an IDE for Python such as [PyCharm](https://www.jetbrains.com/pycharm-edu/), [Anaconda](http://continuum.io/downloads), [Python(x,y)](https://code.google.com/p/pythonxy/) or [Canopy from Enthought](https://store.enthought.com).
+There are many ways to get started with Python. A simple approach for people interested in using Python for data analysis is to install an IDE for Python such as [PyCharm](https://www.jetbrains.com/pycharm-edu/), [Anaconda](http://continuum.io/downloads), [Python(x,y)](http://python-xy.github.io) or [Canopy from Enthought](https://store.enthought.com).
 
 You can also install everything directly.
 
