@@ -12,8 +12,8 @@ There are many ways to get started with Python. A simple approach for people int
 You can also install everything directly.
 
 ## Installing Python without an IDE
-### Mac OS X
-You already have Python installed on OS X, but it's best to get the latest version of Python and not mess around with your system Python. One way is to use a Python manager such as [pyenv](https://github.com/yyuu/pyenv), which you can install with [Homebrew](http://brew.sh):
+### macOS
+You already have Python installed on macOS, but it's best to get the latest version of Python and not mess around with your system Python. One way is to use a Python manager such as [pyenv](https://github.com/yyuu/pyenv), which you can install with [Homebrew](http://brew.sh):
 ```
 brew update
 brew install pyenv
@@ -25,8 +25,8 @@ Julia does not come with much of interface, but [Juno](http://junolab.org) provi
 
 ## Reading Stata files into Julia
 [DataRead](https://github.com/WizardMac/DataRead.jl) provides the ability to read Stata files directly into Julia. In order to install it, you'll first need to install some dependencies.
-### Mac OS X
-With OS X, you can install the necessary dependencies with the following:
+### macOS
+With macOS, you can install the necessary dependencies with the following:
 ```
 brew update
 brew install ragel libiconv
