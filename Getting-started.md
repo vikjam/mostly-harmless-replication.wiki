@@ -21,7 +21,7 @@ brew install pyenv
 Make sure to follow the instructions on [pyenv](https://github.com/yyuu/pyenv) for adding shims to your .bash_profile or .bash_rc. It's helpful to use something like the [Scipy Superpack](http://stronginference.com/ScipySuperpack/) to install all the libraries used in Python for data analysis.
 
 # Julia
-Julia does not come with much of interface, [JuliaPro](http://juliacomputing.com/products/juliapro.html) and [Juno](http://junolab.org) provides a nice graphical interface. [IJulia](https://github.com/JuliaLang/IJulia.jl) provides another alternative to interacting with Julia. Quantitive Economics has a [nice guide](http://quant-econ.net/jl/getting_started.html#ijulia) to setting up Julia. Also, checkout the [Wikibooks guide](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started) about getting started with Julia (in particular, the advice on how to invoke Julia from the command line).
+Julia does not come with much of interface, [JuliaPro](http://juliacomputing.com/products/juliapro.html) and [Juno](http://junolab.org) provide a nice graphical interface. [IJulia](https://github.com/JuliaLang/IJulia.jl) provides another alternative to interacting with Julia. Quantitive Economics has a [nice guide](http://quant-econ.net/jl/getting_started.html#ijulia) to setting up Julia. Also, checkout the [Wikibooks guide](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started) about getting started with Julia (in particular, the advice on how to invoke Julia from the command line).
 
 ## Reading Stata files into Julia
 [DataRead](https://github.com/WizardMac/DataRead.jl) provides the ability to read Stata files directly into Julia. In order to install it, you'll first need to install some dependencies.
