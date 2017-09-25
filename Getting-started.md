@@ -24,7 +24,7 @@ Make sure to follow the instructions on [pyenv](https://github.com/yyuu/pyenv) f
 Julia does not come with much of interface, [JuliaPro](http://juliacomputing.com/products/juliapro.html) and [Juno](http://junolab.org) provide a nice graphical interface. [IJulia](https://github.com/JuliaLang/IJulia.jl) provides another alternative to interacting with Julia. Quantitive Economics has a [nice guide](http://quant-econ.net/jl/getting_started.html#ijulia) to setting up Julia. Also, checkout the [Wikibooks guide](https://en.wikibooks.org/wiki/Introducing_Julia/Getting_started) about getting started with Julia (in particular, the advice on how to invoke Julia from the command line).
 
 ## Reading Stata files into Julia
-[DataRead](https://github.com/WizardMac/DataRead.jl) provides the ability to read Stata files directly into Julia. In order to install it, you'll first need to install some dependencies.
+[ReadStat](https://github.com/WizardMac/ReadStat.jl) provides the ability to read Stata files directly into Julia. In order to install it, you'll first need to install some dependencies.
 ### macOS
 With macOS, you can install the necessary dependencies with the following:
 ```
@@ -39,3 +39,5 @@ Then you can install DataRead in Julia,
 ```julia
 Pkg.clone("https://github.com/WizardMac/DataRead.jl.git")
 ```
+
+Alternatively, [StatFiles](https://github.com/davidanthoff/StatFiles.jl) extends [FileIO](https://github.com/JuliaIO/FileIO.jl) to import SAS, SPSS, and Stata files.
