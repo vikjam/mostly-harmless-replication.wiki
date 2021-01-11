@@ -41,3 +41,22 @@ Pkg.clone("https://github.com/WizardMac/DataRead.jl.git")
 ```
 
 Alternatively, [StatFiles](https://github.com/davidanthoff/StatFiles.jl) extends [FileIO](https://github.com/JuliaIO/FileIO.jl) to import SAS, SPSS, and Stata files.
+
+# Editing Code
+
+## Jupyter Lab
+
+[Jupyter Lab](https://jupyterlab.readthedocs.io/en/stable/) has become a popular interface for working with Jupyter notebooks.
+
+### Kernels
+
+The impetus for Jupyter notebooks was Python, but you can install additional "kernels" so that you can use with Stata, R or Julia in a Jupyter notebook.
+
+### Useful extensions for Jupyter Lab
+
+- [jupyterlab-toc](https://github.com/jupyterlab/jupyterlab-toc): Get a helpful table of contents in the sidebar for navigating your notebook.
+- [jupyterlab-variableInspector](https://github.com/lckr/jupyterlab-variableInspector): A quick way to browse variables you have defined in your notebook.
+
+### Miscellaneous 
+
+- Checkout this [Medium post](https://towardsdatascience.com/getting-the-most-out-of-jupyter-lab-9b3198f88f2d) by Towards Data Science on additional features.
